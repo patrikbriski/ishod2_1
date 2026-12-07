@@ -12,3 +12,6 @@
   pokretanje index.js na port 3000: node index.js
 9*postavljanje git korisničkih podataka: git config --global user.name "patrikbriski"
                                          git config --global user.email "patrik.briski2@gmail.com"
+  git status: provjera statusa
+  dodavanje promjena: git add .
+  slanje na github: git push -u origin main                                 
